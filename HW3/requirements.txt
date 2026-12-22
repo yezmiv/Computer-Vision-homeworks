@@ -1,0 +1,8 @@
+python 3.14
+numpy 2.4.4
+scipy 1.17.1
+scikit-learn 1.9.1
+scikit-image 0.26.0
+pandas 3.0.2
+matplotlib 3.10.8
+opencv-python 5.0.0.93
